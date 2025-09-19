@@ -1,0 +1,8 @@
+fastapi[all]
+uvicorn
+Pillow
+numpy
+openai==1.91.0
+python-multipart
+python-dotenv
+requests
